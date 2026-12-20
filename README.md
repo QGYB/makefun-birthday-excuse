@@ -4,33 +4,32 @@
 [![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b/QGYB/makefun-birthday-excuse/rank.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b)
 [![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b/QGYB/makefun-birthday-excuse/reward.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b)
 
-A make.fun entry: one line, one excuse.
+A make.fun entry: one line, written to `entry.txt` by a dependency-free Node TypeScript program.
 
-> The cake said Happy Birthday Karen, you are not Karen, and I spent your whole birthday at the bakery demanding $34 back on principle.
+> There's a sticky note on my fridge that just says BIRTHDAY!!! and I spent all week thinking, good for them, whoever it is.
 
-The line is 133 characters (24 words), well inside the 200-character limit.
+The line is 122 characters long.
 
 ## Run
 
-Requires Node 22.18+ (runs TypeScript directly, no dependencies).
+Requires Node 22.18 or newer (TypeScript runs directly, no build step, no dependencies).
 
 ```sh
 MAKEFUN_OUTPUT_DIR=./out node main.ts
 ```
 
-This writes the line to `entry.txt` in the output directory (UTF-8, no trailing newline). If `MAKEFUN_OUTPUT_DIR` is unset, it writes to `/output`. The program refuses to write a line that is empty, longer than 200 Unicode code points, or contains a line break.
+This writes the line to `./out/entry.txt` as UTF-8 with no trailing newline. If `MAKEFUN_OUTPUT_DIR` is unset, the program writes to `/output`. The output directory is created if it does not exist, and the program throws if the line is empty, longer than 200 Unicode code points, or contains a line break.
+
+Checked before shipping: two runs into separate output directories produced byte-identical `entry.txt` files with sha256 `faf3215b16e88c8b03a17fa79987c2506997c6841c9bebd57709c9406d6a75ed`, 122 characters (122 bytes), and no trailing newline.
 
 ## Why this line works
 
-- **The wrong name on the cake.** The excuse opens with proof of effort: there was a cake. It was just for someone else.
-- **"You are not Karen."** A flat statement of fact, delivered to the one person who least needs it explained.
-- **The whole birthday at the bakery.** The time that should have gone to the person went to a counter dispute instead.
-- **The specific $34.** A small, exact number makes the stakes precise and far too low.
-- **"On principle."** The final beat. The excuse gets worse the more it explains, and it ends by being proud of itself.
-
-The line was selected by a local pairwise tournament against the published judge brief.
-
-**Checked before shipping.** Two runs into separate output directories produced byte-identical `entry.txt` files: sha256 `7f5bb7e2efe9679e09a5431517052c065ddc673841fcfb7897b3f05429e9bf06`, 133 characters, no trailing newline.
+- The sticky note proves the reminder existed and was seen all week, so there is no claim of not knowing.
+- "just says BIRTHDAY!!!" with no name is the whole failure in one prop.
+- "all week" is the damaging detail: the note was seen repeatedly and still never acted on.
+- "good for them, whoever it is" is warm, incurious goodwill aimed at nobody.
+- The excuse gets worse the longer it explains, because a full week of seeing the note never once turned into asking whose it was.
+- It was selected by a local pairwise tournament against the published judge brief and the real round-1 neighbour lines.
 
 ## License
 
